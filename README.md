@@ -1,16 +1,37 @@
-# React + Vite
+# Quiz App
+A simple and interactive Quiz Application built using React, Tailwind CSS, HTML, and JavaScript. It allows users to answer multiple-choice questions, check their answers, and view their final score.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Features
+- Multiple-choice quiz questions
+- Interactive answer selection
+- Highlights correct answers in green and incorrect answers in red
+- Displays the current question number
+- Calculates and displays the final score
+- Reset button to restart the quiz
 
-Currently, two official plugins are available:
+## Technologies Used
+- **React.js** – For building the user interface and managing components.
+- **JavaScript (JSX)** – For application logic and interactivity.
+- **HTML5** – For structuring the application.
+- **Tailwind CSS** – For styling the user interface.
+- **Vite** – For the development environment.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Getting Started
+Follow these steps to run the project locally.
 
-## React Compiler
+1. Clone the repository:
+   git clone YOUR_REPOSITORY_URL
+   
+2. Navigate to the project folder:
+   cd quiz-app
+  
+3. Install dependencies:
+   npm install
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+4. Start the development server:
+   npm run dev
 
-## Expanding the ESLint configuration
+5. Open the local URL displayed in your terminal.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Purpose
+This project was built to practice React fundamentals, component-based development, JavaScript logic, and styling with Tailwind CSS.
