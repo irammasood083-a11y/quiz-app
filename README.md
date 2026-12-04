@@ -20,7 +20,7 @@ A simple and interactive Quiz Application built using React, Tailwind CSS, HTML,
 Follow these steps to run the project locally.
 
 1. Clone the repository:
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/irammasood083-a11y/quiz-app
    
 2. Navigate to the project folder:
    cd quiz-app
